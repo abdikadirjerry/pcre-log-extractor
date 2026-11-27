@@ -1,0 +1,112 @@
+:root {
+  --bg-plum: #0f0a1a;
+  --surface-violet: #1a122b;
+  --surface-deep: #090610;
+  --border-uv: #322352;
+  --text-lavender: #f5f3ff;
+  --text-muted: #a79bc2;
+  --violet: #a855f7;
+  --mint: #34d399;
+  --crimson: #f43f5e;
+  --amber: #fbbf24;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: var(--bg-plum);
+  color: var(--text-lavender);
+  line-height: 1.5;
+}
+
+.topbar {
+  background: var(--surface-deep);
+  border-bottom: 2px solid var(--violet);
+  padding: 1rem 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.brand { font-weight: 800; font-size: 1.05rem; letter-spacing: 0.05em; }
+.brand span { color: var(--violet); }
+
+.nav-tabs {
+  display: flex;
+  gap: 0.4rem;
+  background: var(--surface-violet);
+  padding: 0.3rem;
+  border-radius: 8px;
+  border: 1px solid var(--border-uv);
+}
+
+.nav-tabs a {
+  color: var(--text-muted);
+  text-decoration: none;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.4rem 0.85rem;
+  border-radius: 6px;
+}
+
+.nav-tabs a.active {
+  background: var(--violet);
+  color: #090610;
+}
+
+.container {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 1.75rem 2rem 3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+
+.card {
+  background: var(--surface-violet);
+  border: 1px solid var(--border-uv);
+  border-radius: 12px;
+  padding: 1.25rem;
+}
+
+.kpi-label {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--text-muted);
+}
+
+.kpi-val {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 1.4rem;
+  font-weight: 800;
+  margin-top: 0.25rem;
+}
+
+.violet { color: var(--violet); }
+.mint { color: var(--mint); }
+.crimson { color: var(--crimson); }
+.amber { color: var(--amber); }
+
+.btn-violet {
+  background: var(--violet);
+  color: #090610;
+  border: none;
+  padding: 0.6rem 1.05rem;
+  border-radius: 7px;
+  font-weight: 700;
+  font-size: 0.84rem;
+  cursor: pointer;
+}
+
+.btn-violet:hover { background: #c084fc; }
